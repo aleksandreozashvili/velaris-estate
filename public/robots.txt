@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://velariestate.ge/sitemap.xml

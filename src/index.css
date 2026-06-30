@@ -1,0 +1,76 @@
+@import "tailwindcss";
+@config "../tailwind.config.js";
+
+@theme {
+  --color-gold-50: #FDFBF4;
+  --color-gold-100: #FBF6E4;
+  --color-gold-200: #F6EBC4;
+  --color-gold-300: #EEDD9D;
+  --color-gold-400: #E4CA6C;
+  --color-gold-500: #D4AF37;
+  --color-gold-600: #BA9228;
+  --color-gold-700: #947120;
+  --color-gold-800: #7A5B20;
+  --color-gold-900: #664B20;
+  --color-gold-950: #3B2A10;
+
+  --color-dark-bg: #0B0D11;
+  --color-dark-surface: #13161C;
+  --color-dark-card: #1A1E26;
+  --color-light-bg: #F8FAFC;
+
+  --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+  --font-display: 'Outfit', system-ui, sans-serif;
+}
+
+@layer base {
+  body {
+    background-color: #F8FAFC;
+    color: #111827;
+    font-family: var(--font-sans);
+    overflow-x: hidden;
+  }
+
+  html.dark body {
+    background-color: #0B0D11;
+    color: #F9FAFB;
+  }
+}
+
+/* Luxury Custom Styles */
+.glass-panel {
+  background: rgba(19, 22, 28, 0.75);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.glass-panel-gold {
+  background: rgba(212, 175, 55, 0.08);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(212, 175, 55, 0.25);
+}
+
+.text-gradient-gold {
+  background: linear-gradient(135deg, #FFF 0%, #D4AF37 50%, #947120 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.bg-gold-gradient {
+  background: linear-gradient(135deg, #E4CA6C 0%, #D4AF37 50%, #BA9228 100%);
+}
+
+.shadow-gold-glow {
+  box-shadow: 0 0 25px rgba(212, 175, 55, 0.25);
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-8px); }
+}
+
+.animate-float {
+  animation: float 4s ease-in-out infinite;
+}
