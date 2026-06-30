@@ -1,4 +1,4 @@
-import React from 'react';
+﻿import React from 'react';
 import { useLanguage } from '../i18n';
 import { SectionHeading } from '../components/SectionHeading';
 import { benefits } from '../data/benefits';
@@ -54,7 +54,7 @@ export const Benefits: React.FC = () => {
 
               <div className="mt-8 pt-6 border-t border-gray-100 dark:border-white/10 flex items-center justify-between">
                 <span className="text-xs font-bold uppercase text-gray-400 tracking-widest">
-                  Velari Guarantee
+                  Velaris Guarantee
                 </span>
                 <span className="text-gold-600 dark:text-gold-400 font-bold text-sm flex items-center gap-1 group-hover:translate-x-1 transition-transform">
                   →

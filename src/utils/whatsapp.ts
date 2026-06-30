@@ -1,4 +1,4 @@
-import type { Language } from '../types';
+﻿import type { Language } from '../types';
 
 export interface WhatsAppInquiry {
   name: string;
@@ -16,7 +16,7 @@ export const generateWhatsAppUrl = (data: WhatsAppInquiry, lang: Language): stri
   let text = '';
 
   if (lang === 'ka') {
-    text = `გამარჯობა, მსურს კონსულტაცია Velari Estate-თან.\n\n` +
+    text = `გამარჯობა, მსურს კონსულტაცია Velaris Estate-თან.\n\n` +
       `👤 სახელი: ${data.name}\n` +
       `📞 ტელეფონი: ${data.phone}\n` +
       (data.email ? `📧 ელ.ფოსტა: ${data.email}\n` : '') +
@@ -25,7 +25,7 @@ export const generateWhatsAppUrl = (data: WhatsAppInquiry, lang: Language): stri
       (data.message ? `💬 შეტყობინება: ${data.message}\n\n` : '\n') +
       `👉 დააჭირეთ გაგზავნას (Press Send)`;
   } else if (lang === 'ru') {
-    text = `Здравствуйте, меня интересует консультация в Velari Estate.\n\n` +
+    text = `Здравствуйте, меня интересует консультация в Velaris Estate.\n\n` +
       `👤 Имя: ${data.name}\n` +
       `📞 Телефон: ${data.phone}\n` +
       (data.email ? `📧 Email: ${data.email}\n` : '') +
@@ -35,7 +35,7 @@ export const generateWhatsAppUrl = (data: WhatsAppInquiry, lang: Language): stri
       `👉 Нажмите Отправить (Press Send)`;
   } else {
     // English (default fallback)
-    text = `Hello, I would like to inquire with Velari Estate.\n\n` +
+    text = `Hello, I would like to inquire with Velaris Estate.\n\n` +
       `👤 Name: ${data.name}\n` +
       `📞 Phone: ${data.phone}\n` +
       (data.email ? `📧 Email: ${data.email}\n` : '') +

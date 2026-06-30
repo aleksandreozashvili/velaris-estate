@@ -1,4 +1,4 @@
-
+﻿
 export const translations = {
   nav: {
     home: { ka: 'მთავარი', en: 'Home', ru: 'Главная' },
@@ -51,7 +51,7 @@ export const translations = {
     learnMore: { ka: 'გაიგეთ მეტი', en: 'Learn More', ru: 'Узнать больше' },
   },
   whyUs: {
-    badge: { ka: 'რატომ VELARI ESTATE', en: 'THE VELARI ADVANTAGE', ru: 'ПРЕИМУЩЕСТВО VELARI' },
+    badge: { ka: 'რატომ VELARIS ESTATE', en: 'THE VELARIS ADVANTAGE', ru: 'ПРЕИМУЩЕСТВО VELARIS' },
     title: { ka: 'სტანდარტს მიღმა — პერსონალური მიდგომა', en: 'Beyond Standards — A Tailored Private Experience', ru: 'Выше стандартов — Персональный подход' },
     subtitle: { ka: 'ჩვენი გუნდი აერთიანებს მრავალწლიან გამოცდილებას, ადგილობრივი ბაზრის ღრმა ცოდნასა და საერთაშორისო სტანდარტებს.', en: 'We bridge deep local intelligence with international private banking standards of discretion and precision.', ru: 'Мы объединяем глубокое знание местного рынка с международными стандартами конфиденциальности и сервиса.' },
     conciergeTitle: { ka: 'VIP კონსიერჟი & ტრანსფერი', en: 'VIP Chauffeur & Property Tours', ru: 'VIP Трансфер и туры по объектам' },
@@ -120,13 +120,13 @@ export const translations = {
     directionsBtn: { ka: 'მარშრუტის გახსნა', en: 'Open Directions', ru: 'Проложить маршрут' },
   },
   footer: {
-    desc: { ka: 'Velari Estate — თბილისის წამყვანი პრემიუმ უძრავი ქონების სააგენტო. თქვენი სანდო პარტნიორი გაყიდვების, ქირაობისა და ინვესტიციების სფეროში.', en: 'Velari Estate is premier luxury real estate brokerage in Tbilisi providing bespoke residential and investment advisory.', ru: 'Velari Estate — ведущее агентство элитной недвижимости в Тбилиси. Продажа, аренда и инвестиционный консалтинг.' },
+    desc: { ka: 'Velaris Estate — თბილისის წამყვანი პრემიუმ უძრავი ქონების სააგენტო. თქვენი სანდო პარტნიორი გაყიდვების, ქირაობისა და ინვესტიციების სფეროში.', en: 'Velaris Estate is premier luxury real estate brokerage in Tbilisi providing bespoke residential and investment advisory.', ru: 'Velaris Estate — ведущее агентство элитной недвижимости в Тбилиси. Продажа, аренда и инвестиционный консалтинг.' },
     quickLinks: { ka: 'სწრაფი ბმულები', en: 'Quick Links', ru: 'Быстрые ссылки' },
     districts: { ka: 'პოპულარული უბნები', en: 'Popular Districts', ru: 'Популярные районы' },
     newsletterTitle: { ka: 'საინვესტიციო დაიჯესტი', en: 'Investment Digest', ru: 'Инвестиционный дайджест' },
     newsletterDesc: { ka: 'მიიღეთ ექსკლუზიური Off-Market შეთავაზებები პირველმა.', en: 'Subscribe to receive confidential unlisted property releases.', ru: 'Подпишитесь, чтобы получать закрытые предложения первыми.' },
     emailInput: { ka: 'თქვენი ელ.ფოსტა', en: 'Enter your email', ru: 'Ваш эл. адрес' },
     subscribeBtn: { ka: 'გამოწერა', en: 'Subscribe', ru: 'Подписаться' },
-    copyright: { ka: '© 2026 Velari Estate. ყველა უფლება დაცულია.', en: '© 2026 Velari Estate. All rights reserved.', ru: '© 2026 Velari Estate. Все права защищены.' },
+    copyright: { ka: '© 2026 Velaris Estate. ყველა უფლება დაცულია.', en: '© 2026 Velaris Estate. All rights reserved.', ru: '© 2026 Velaris Estate. Все права защищены.' },
   }
 };

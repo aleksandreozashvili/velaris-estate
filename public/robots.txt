@@ -1,4 +1,4 @@
-User-agent: *
+﻿User-agent: *
 Allow: /
 
-Sitemap: https://velariestate.ge/sitemap.xml
+Sitemap: https://velarisestate.ge/sitemap.xml

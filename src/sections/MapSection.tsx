@@ -1,4 +1,4 @@
-import React from 'react';
+﻿import React from 'react';
 import { useLanguage } from '../i18n';
 import { SectionHeading } from '../components/SectionHeading';
 import { Navigation, MapPin, ExternalLink } from 'lucide-react';
@@ -21,7 +21,7 @@ export const MapSection: React.FC = () => {
       <div className="relative rounded-3xl overflow-hidden border border-gray-200 dark:border-white/10 shadow-2xl bg-gray-900 h-[450px] sm:h-[550px]">
         {/* Realistic Styled Google Map iframe or Interactive Visual Representation */}
         <iframe
-          title="Velari Estate Headquarters Location in Tbilisi Vake"
+          title="Velaris Estate Headquarters Location in Tbilisi Vake"
           src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2978.36142718151!2d44.75681127602336!3d41.71271607126046!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x40447333a46de5f9%3A0xc31c0ec99df1936!2sIlia%20Chavchavadze%20Avenue%2C%20Tbilisi!5e0!3m2!1sen!2sge!4v1719741234567!5m2!1sen!2sge"
           width="100%"
           height="100%"
@@ -37,7 +37,7 @@ export const MapSection: React.FC = () => {
           <div className="flex items-start justify-between gap-4 mb-4">
             <div>
               <span className="text-xs font-black uppercase tracking-widest text-gold-600 dark:text-gold-400 block mb-1">
-                Velari Private Lounge
+                Velaris Private Lounge
               </span>
               <h3 className="text-xl font-extrabold text-gray-900 dark:text-white flex items-center gap-2">
                 <MapPin className="w-5 h-5 text-gold-500 shrink-0" />

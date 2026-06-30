@@ -49,15 +49,16 @@ export const Navbar: React.FC = () => {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between">
         {/* Brand Logo */}
         <a href="#home" className="flex items-center gap-3 group">
-          <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-gold-400 via-gold-500 to-gold-700 flex items-center justify-center shadow-gold-glow group-hover:scale-105 transition-transform">
-            <svg className="w-6 h-6 text-dark-bg" viewBox="0 0 24 24" fill="currentColor">
-              <path d="M12 2L2 22h4l6-12 6 12h4L12 2z"/>
-              <path d="M12 8L7 18h10L12 8z" opacity="0.3"/>
-            </svg>
+          <div className="w-11 h-11 sm:w-12 sm:h-12 flex items-center justify-center group-hover:scale-105 transition-transform shrink-0">
+            <img
+              src="/logo.png"
+              alt="Velaris Estate Logo"
+              className="w-full h-full object-contain filter drop-shadow-[0_0_10px_rgba(212,175,55,0.35)]"
+            />
           </div>
           <div className="flex flex-col">
             <span className="text-xl sm:text-2xl font-black tracking-widest text-gray-900 dark:text-white uppercase leading-none font-display">
-              VELARI
+              VELARIS
             </span>
             <span className="text-[10px] tracking-[0.3em] text-gold-600 dark:text-gold-400 font-semibold uppercase">
               ESTATE

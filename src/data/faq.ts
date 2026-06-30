@@ -1,4 +1,4 @@
-import type { FAQItem } from '../types';
+﻿import type { FAQItem } from '../types';
 
 export const faqData: FAQItem[] = [
   {
@@ -24,15 +24,15 @@ export const faqData: FAQItem[] = [
     },
     answer: {
       ka: 'მოკლევადიანი ბინადრობის უფლების მისაღებად საკმარისია შეიძინოთ $100,000 აშშ დოლარის ეკვივალენტის ღირებულების უძრავი ქონება. ჩვენი იურისტები უზრუნველყოფენ შეფასებისა და საბუთების სრულ მართვას.',
-      en: 'A qualifying investment of $100,000 USD equivalent in real estate entitles the investor, their spouse, and children to apply for a Georgian Short-Term Residence Permit. Velari Estate manages the entire legal application.',
-      ru: 'Инвестиции в недвижимость рыночной стоимостью от $100,000 USD дают право вам и членам вашей семьи претендовать на краткосрочный ВНЖ Грузии. Юристы Velari Estate полностью сопровождают процесс.'
+      en: 'A qualifying investment of $100,000 USD equivalent in real estate entitles the investor, their spouse, and children to apply for a Georgian Short-Term Residence Permit. Velaris Estate manages the entire legal application.',
+      ru: 'Инвестиции в недвижимость рыночной стоимостью от $100,000 USD дают право вам и членам вашей семьи претендовать на краткосрочный ВНЖ Грузии. Юристы Velaris Estate полностью сопровождают процесс.'
     },
     category: { ka: 'ბინადრობა & ვიზა', en: 'Residency & Visa', ru: 'ВНЖ и Визы' }
   },
   {
     id: 'rental-management-process',
     question: {
-      ka: 'როგორ მართავს Velari Estate ჩემს გაქირავებულ ქონებას თუ საზღვარგარეთ ვიმყოფები?',
+      ka: 'როგორ მართავს Velaris Estate ჩემს გაქირავებულ ქონებას თუ საზღვარგარეთ ვიმყოფები?',
       en: 'How does remote turnkey property management work if I live abroad?',
       ru: 'Как работает удаленное управление недвижимостью, если я нахожусь за границей?'
     },

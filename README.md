@@ -1,6 +1,6 @@
-# Velari Estate — Innovative Real Estate Partners in Tbilisi
+﻿# Velaris Estate — Innovative Real Estate Partners in Tbilisi
 
-Velari Estate is an elite real estate sales and rental platform designed for high-net-worth individuals, investors, and residents in Tbilisi, Georgia. Featuring a state-of-the-art multilingual interface (KA, EN, RU), interactive property filtering, virtual inquiry integration, and bespoke dark/light glassmorphic UI.
+Velaris Estate is an elite real estate sales and rental platform designed for high-net-worth individuals, investors, and residents in Tbilisi, Georgia. Featuring a state-of-the-art multilingual interface (KA, EN, RU), interactive property filtering, virtual inquiry integration, and bespoke dark/light glassmorphic UI.
 
 ## Features
 

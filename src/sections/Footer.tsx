@@ -41,15 +41,17 @@ export const Footer: React.FC = () => {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-12 pb-16 border-b border-gray-800 dark:border-white/10">
           <div className="lg:col-span-4 space-y-6">
-            <a href="#home" className="flex items-center gap-3">
-              <div className="w-10 h-10 rounded-xl bg-gold-gradient flex items-center justify-center shadow-gold-glow">
-                <svg className="w-6 h-6 text-dark-bg" viewBox="0 0 24 24" fill="currentColor">
-                  <path d="M12 2L2 22h4l6-12 6 12h4L12 2z"/>
-                </svg>
+            <a href="#home" className="flex items-center gap-3 group">
+              <div className="w-12 h-12 flex items-center justify-center group-hover:scale-105 transition-transform shrink-0">
+                <img
+                  src="/logo.png"
+                  alt="Velaris Estate Logo"
+                  className="w-full h-full object-contain filter drop-shadow-[0_0_10px_rgba(212,175,55,0.35)]"
+                />
               </div>
               <div className="flex flex-col">
                 <span className="text-2xl font-black tracking-widest text-white uppercase leading-none font-display">
-                  VELARI
+                  VELARIS
                 </span>
                 <span className="text-[10px] tracking-[0.3em] text-gold-400 font-semibold uppercase">
                   ESTATE
